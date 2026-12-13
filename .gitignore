@@ -7,3 +7,19 @@ __pycache__/
 .vscode/
 *.log
 .DS_Store
+# Debugging files
+check_gradcam.py
+check_gradcam.pyc
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+mlvenv/
+.env
+
+# Temporary files
+*.log
+.DS_Store

@@ -23,13 +23,12 @@ def load_skin_model():
 
 # Build Grad-CAM model
 def build_gradcam_model(model):
-
     base_model = model.get_layer("efficientnetb0")
 
     grad_model = tf.keras.Model(
         inputs=base_model.input,
         outputs=[
-            base_model.get_layer("top_conv").output,
+            base_model.get_layer("top_activation").output,
             base_model.output
         ]
     )
